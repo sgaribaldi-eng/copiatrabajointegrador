@@ -29,8 +29,8 @@ fetch("https://dummyjson.com/products/category/home-decoration")
         console.log(error)
     })
 
-    fetch("https://dummyjson.com/products/category/furniture")
-      .then(function(response){
+fetch("https://dummyjson.com/products/category/furniture")
+    .then(function(response){
         return response.json()
     })
      .then(function(data){
